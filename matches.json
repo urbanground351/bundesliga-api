@@ -1,15 +1,7 @@
 {
-  "last_updated": "2026-11-28T18:37:13.017631",
+  "last_updated": "2026-11-29T00:00:10.416945",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
-    {
-      "league": "Almanya Bundesliga",
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "time": "20:30",
-      "date": "28.11.2026",
-      "odds": "MS1: 2.30 | X: 2.88 | MS2: 3.30"
-    },
     {
       "league": "Almanya Bundesliga",
       "home": "SC Freiburg",
@@ -40,7 +32,7 @@
       "away": "SC Paderborn 07",
       "time": "22:30",
       "date": "04.12.2026",
-      "odds": "MS1: 1.14 | X: 8.50 | MS2: 15.00"
+      "odds": "MS1: 1.14 | X: 8.00 | MS2: 14.00"
     },
     {
       "league": "Almanya Bundesliga",
