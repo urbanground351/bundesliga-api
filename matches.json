@@ -1,22 +1,14 @@
 {
-  "last_updated": "2026-12-05T18:27:55.581684",
+  "last_updated": "2026-12-06T00:28:35.651938",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
-      "time": "20:30",
-      "date": "05.12.2026",
-      "odds": "MS1: 2.05 | X: 2.95 | MS2: 3.85"
-    },
     {
       "league": "Almanya Bundesliga",
       "home": "FC Schalke 04",
       "away": "Borussia Dortmund",
       "time": "17:30",
       "date": "06.12.2026",
-      "odds": "MS1: 4.90 | X: 3.95 | MS2: 1.63"
+      "odds": "MS1: 4.80 | X: 4.00 | MS2: 1.63"
     },
     {
       "league": "Almanya Bundesliga",
@@ -36,19 +28,19 @@
     },
     {
       "league": "Almanya Bundesliga",
-      "home": "SC Paderborn 07",
-      "away": "Elversberg",
-      "time": "17:30",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.20 | X: 3.65 | MS2: 2.90"
-    },
-    {
-      "league": "Almanya Bundesliga",
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
       "time": "17:30",
       "date": "12.12.2026",
       "odds": "MS1: 1.41 | X: 5.00 | MS2: 6.10"
+    },
+    {
+      "league": "Almanya Bundesliga",
+      "home": "SC Paderborn 07",
+      "away": "Elversberg",
+      "time": "17:30",
+      "date": "12.12.2026",
+      "odds": "MS1: 2.20 | X: 3.65 | MS2: 2.90"
     },
     {
       "league": "Almanya Bundesliga",
