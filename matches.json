@@ -1,15 +1,7 @@
 {
-  "last_updated": "2026-12-06T16:59:13.252083",
+  "last_updated": "2026-12-06T23:12:11.399736",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Elversberg",
-      "away": "VfB Stuttgart",
-      "time": "19:30",
-      "date": "06.12.2026",
-      "odds": "MS1: 1.34 | X: 5.10 | MS2: 7.00"
-    },
     {
       "league": "Almanya Bundesliga",
       "home": "Hamburger SV",
@@ -80,7 +72,7 @@
       "away": "Bayer Leverkusen",
       "time": "21:30",
       "date": "13.12.2026",
-      "odds": "MS1: 3.50 | X: 3.80 | MS2: 1.91"
+      "odds": "MS1: 3.50 | X: 3.90 | MS2: 1.89"
     }
   ]
 }
