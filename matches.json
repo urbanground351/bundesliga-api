@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-08T15:57:12.928133",
+  "last_updated": "2026-12-09T01:44:19.272879",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
+    {
+      "league": "Almanya Bundesliga",
+      "home": "Bayern Munich (W)",
+      "away": "1. FC Nürnberg (W)",
+      "time": "20:30",
+      "date": "11.12.2026",
+      "odds": "MS1: 0.00 | X: 16.00 | MS2: 36.00"
+    },
     {
       "league": "Almanya Bundesliga",
       "home": "Hamburger SV",
@@ -56,7 +64,7 @@
       "away": "SC Freiburg",
       "time": "17:30",
       "date": "13.12.2026",
-      "odds": "MS1: 2.40 | X: 3.60 | MS2: 2.65"
+      "odds": "MS1: 2.40 | X: 3.55 | MS2: 2.65"
     },
     {
       "league": "Almanya Bundesliga",
@@ -64,7 +72,7 @@
       "away": "Bayern Munich",
       "time": "19:30",
       "date": "13.12.2026",
-      "odds": "MS1: 5.50 | X: 5.10 | MS2: 1.44"
+      "odds": "MS1: 4.40 | X: 4.40 | MS2: 1.61"
     },
     {
       "league": "Almanya Bundesliga",
@@ -73,6 +81,14 @@
       "time": "21:30",
       "date": "13.12.2026",
       "odds": "MS1: 3.50 | X: 3.90 | MS2: 1.88"
+    },
+    {
+      "league": "Almanya Bundesliga",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "time": "22:30",
+      "date": "18.12.2026",
+      "odds": "MS1: 1.17 | X: 7.50 | MS2: 12.00"
     }
   ]
 }
