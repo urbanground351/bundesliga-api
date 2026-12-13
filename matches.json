@@ -1,54 +1,14 @@
 {
-  "last_updated": "2026-12-13T07:47:08.738909",
+  "last_updated": "2026-12-13T23:13:58.675039",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
-    {
-      "league": "Almanya Bundesliga",
-      "home": "1. FC Union Berlin (W)",
-      "away": "1. FSV Mainz 05 (W)",
-      "time": "16:00",
-      "date": "13.12.2026",
-      "odds": "MS1: 1.14 | X: 6.75 | MS2: 10.50"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Mainz 05",
-      "away": "SC Freiburg",
-      "time": "17:30",
-      "date": "13.12.2026",
-      "odds": "MS1: 2.45 | X: 3.35 | MS2: 2.75"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "SC Freiburg (W)",
-      "away": "VfL Wolfsburg (W)",
-      "time": "18:00",
-      "date": "13.12.2026",
-      "odds": "MS1: 10.00 | X: 6.00 | MS2: 1.16"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "TSG Hoffenheim",
-      "away": "Bayern Munich",
-      "time": "19:30",
-      "date": "13.12.2026",
-      "odds": "MS1: 3.60 | X: 4.20 | MS2: 1.81"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Werder Bremen",
-      "away": "Bayer Leverkusen",
-      "time": "21:30",
-      "date": "13.12.2026",
-      "odds": "MS1: 3.55 | X: 3.95 | MS2: 1.85"
-    },
     {
       "league": "Almanya Bundesliga",
       "home": "Bayer Leverkusen (W)",
       "away": "1. FC Köln (W)",
       "time": "20:00",
       "date": "14.12.2026",
-      "odds": "MS1: 1.75 | X: 3.45 | MS2: 3.80"
+      "odds": "MS1: 1.86 | X: 3.30 | MS2: 3.45"
     },
     {
       "league": "Almanya Bundesliga",
@@ -56,7 +16,7 @@
       "away": "Werder Bremen",
       "time": "22:30",
       "date": "18.12.2026",
-      "odds": "MS1: 1.29 | X: 6.00 | MS2: 7.50"
+      "odds": "MS1: 1.36 | X: 5.40 | MS2: 6.75"
     },
     {
       "league": "Almanya Bundesliga",
@@ -64,7 +24,7 @@
       "away": "SC Paderborn 07",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.77 | X: 4.10 | MS2: 3.80"
+      "odds": "MS1: 1.72 | X: 4.20 | MS2: 3.95"
     },
     {
       "league": "Almanya Bundesliga",
@@ -72,7 +32,7 @@
       "away": "1. FC Köln",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.68 | X: 4.10 | MS2: 4.35"
+      "odds": "MS1: 1.77 | X: 3.90 | MS2: 4.00"
     },
     {
       "league": "Almanya Bundesliga",
@@ -80,7 +40,7 @@
       "away": "Hamburger SV",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.90 | X: 3.75 | MS2: 3.60"
+      "odds": "MS1: 1.82 | X: 3.85 | MS2: 3.80"
     },
     {
       "league": "Almanya Bundesliga",
@@ -88,7 +48,7 @@
       "away": "Eintracht Frankfurt",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.50 | X: 4.75 | MS2: 5.10"
+      "odds": "MS1: 1.50 | X: 4.80 | MS2: 5.10"
     },
     {
       "league": "Almanya Bundesliga",
@@ -96,7 +56,7 @@
       "away": "Borussia Dortmund",
       "time": "20:30",
       "date": "19.12.2026",
-      "odds": "MS1: 2.15 | X: 3.85 | MS2: 2.88"
+      "odds": "MS1: 2.20 | X: 3.85 | MS2: 2.75"
     },
     {
       "league": "Almanya Bundesliga",
@@ -104,7 +64,7 @@
       "away": "VfB Stuttgart",
       "time": "17:30",
       "date": "20.12.2026",
-      "odds": "MS1: 2.10 | X: 3.85 | MS2: 3.00"
+      "odds": "MS1: 2.00 | X: 3.85 | MS2: 3.20"
     },
     {
       "league": "Almanya Bundesliga",
@@ -112,7 +72,7 @@
       "away": "TSG Hoffenheim",
       "time": "19:30",
       "date": "20.12.2026",
-      "odds": "MS1: 3.75 | X: 3.95 | MS2: 1.81"
+      "odds": "MS1: 3.70 | X: 3.90 | MS2: 1.83"
     },
     {
       "league": "Almanya Bundesliga",
