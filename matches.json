@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T03:40:02.251933",
+  "last_updated": "2026-12-16T14:53:34.315727",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
     {
@@ -17,6 +17,22 @@
       "time": "22:30",
       "date": "18.12.2026",
       "odds": "MS1: 1.30 | X: 5.80 | MS2: 7.50"
+    },
+    {
+      "league": "Almanya Bundesliga",
+      "home": "1. FC Köln (W)",
+      "away": "VfB Stuttgart (W)",
+      "time": "14:00",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.54 | X: 3.90 | MS2: 4.60"
+    },
+    {
+      "league": "Almanya Bundesliga",
+      "home": "1. FC Nürnberg (W)",
+      "away": "Werder Bremen (W)",
+      "time": "16:00",
+      "date": "19.12.2026",
+      "odds": "MS1: 3.80 | X: 3.75 | MS2: 1.70"
     },
     {
       "league": "Almanya Bundesliga",
@@ -80,7 +96,7 @@
       "away": "Borussia Mönchengladbach",
       "time": "21:30",
       "date": "20.12.2026",
-      "odds": "MS1: 2.17 | X: 3.65 | MS2: 2.95"
+      "odds": "MS1: 2.17 | X: 3.60 | MS2: 3.00"
     }
   ]
 }
