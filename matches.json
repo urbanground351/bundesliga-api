@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T08:55:08.653498",
+  "last_updated": "2026-12-17T15:38:21.220214",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
     {
@@ -16,7 +16,7 @@
       "away": "Werder Bremen",
       "time": "22:30",
       "date": "18.12.2026",
-      "odds": "MS1: 1.29 | X: 6.10 | MS2: 7.50"
+      "odds": "MS1: 1.32 | X: 5.75 | MS2: 7.00"
     },
     {
       "league": "Almanya Bundesliga",
@@ -40,7 +40,7 @@
       "away": "SC Paderborn 07",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.65 | X: 4.30 | MS2: 4.30"
+      "odds": "MS1: 1.61 | X: 4.35 | MS2: 4.50"
     },
     {
       "league": "Almanya Bundesliga",
@@ -76,11 +76,27 @@
     },
     {
       "league": "Almanya Bundesliga",
+      "home": "RB Leipzig (W)",
+      "away": "TSG 1899 Hoffenheim (W)",
+      "time": "16:00",
+      "date": "20.12.2026",
+      "odds": "MS1: 2.55 | X: 3.40 | MS2: 2.32"
+    },
+    {
+      "league": "Almanya Bundesliga",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "time": "17:30",
       "date": "20.12.2026",
-      "odds": "MS1: 1.94 | X: 3.80 | MS2: 3.30"
+      "odds": "MS1: 1.95 | X: 3.80 | MS2: 3.30"
+    },
+    {
+      "league": "Almanya Bundesliga",
+      "home": "Hamburger SV (W)",
+      "away": "Bayern Munich (W)",
+      "time": "18:00",
+      "date": "20.12.2026",
+      "odds": "MS1: 23.00 | X: 11.00 | MS2: 1.01"
     },
     {
       "league": "Almanya Bundesliga",
