@@ -1,22 +1,14 @@
 {
-  "last_updated": "2026-12-18T15:25:06.037729",
+  "last_updated": "2026-12-18T19:56:27.050095",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Eintracht Frankfurt (W)",
-      "away": "SC Freiburg (W)",
-      "time": "20:30",
-      "date": "18.12.2026",
-      "odds": "MS1: 1.26 | X: 5.10 | MS2: 7.50"
-    },
     {
       "league": "Almanya Bundesliga",
       "home": "Bayern Munich",
       "away": "Werder Bremen",
       "time": "22:30",
       "date": "18.12.2026",
-      "odds": "MS1: 1.30 | X: 5.80 | MS2: 7.50"
+      "odds": "MS1: 1.09 | X: 10.50 | MS2: 19.00"
     },
     {
       "league": "Almanya Bundesliga",
@@ -56,7 +48,7 @@
       "away": "Hamburger SV",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.76 | X: 4.00 | MS2: 3.95"
+      "odds": "MS1: 1.72 | X: 4.00 | MS2: 4.10"
     },
     {
       "league": "Almanya Bundesliga",
@@ -88,7 +80,7 @@
       "away": "VfB Stuttgart",
       "time": "17:30",
       "date": "20.12.2026",
-      "odds": "MS1: 1.85 | X: 3.90 | MS2: 3.60"
+      "odds": "MS1: 1.87 | X: 3.90 | MS2: 3.55"
     },
     {
       "league": "Almanya Bundesliga",
@@ -121,6 +113,14 @@
       "time": "21:30",
       "date": "20.12.2026",
       "odds": "MS1: 2.17 | X: 3.60 | MS2: 3.00"
+    },
+    {
+      "league": "Almanya Bundesliga",
+      "home": "VfL Wolfsburg (W)",
+      "away": "1. FC Union Berlin (W)",
+      "time": "20:00",
+      "date": "21.12.2026",
+      "odds": "MS1: 1.24 | X: 5.40 | MS2: 7.50"
     }
   ]
 }
