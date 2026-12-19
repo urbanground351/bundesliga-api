@@ -1,54 +1,14 @@
 {
-  "last_updated": "2026-12-19T14:26:26.827778",
+  "last_updated": "2026-12-19T18:40:41.270381",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
-    {
-      "league": "Almanya Bundesliga",
-      "home": "1. FC Nürnberg (W)",
-      "away": "Werder Bremen (W)",
-      "time": "16:02",
-      "date": "19.12.2026",
-      "odds": "MS1: 1.46 | X: 3.20 | MS2: 8.50"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "time": "17:30",
-      "date": "19.12.2026",
-      "odds": "MS1: 1.52 | X: 4.60 | MS2: 5.10"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Mainz 05",
-      "away": "1. FC Köln",
-      "time": "17:30",
-      "date": "19.12.2026",
-      "odds": "MS1: 2.05 | X: 3.70 | MS2: 3.20"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Elversberg",
-      "away": "Hamburger SV",
-      "time": "17:30",
-      "date": "19.12.2026",
-      "odds": "MS1: 1.67 | X: 4.20 | MS2: 4.20"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Bayer Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "time": "17:30",
-      "date": "19.12.2026",
-      "odds": "MS1: 1.38 | X: 5.40 | MS2: 6.25"
-    },
     {
       "league": "Almanya Bundesliga",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
       "time": "20:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.80 | X: 4.50 | MS2: 3.40"
+      "odds": "MS1: 1.09 | X: 9.00 | MS2: 23.00"
     },
     {
       "league": "Almanya Bundesliga",
@@ -64,7 +24,7 @@
       "away": "VfB Stuttgart",
       "time": "17:30",
       "date": "20.12.2026",
-      "odds": "MS1: 1.91 | X: 3.80 | MS2: 3.50"
+      "odds": "MS1: 1.94 | X: 3.70 | MS2: 3.45"
     },
     {
       "league": "Almanya Bundesliga",
@@ -104,7 +64,7 @@
       "away": "1. FC Union Berlin (W)",
       "time": "20:00",
       "date": "21.12.2026",
-      "odds": "MS1: 1.24 | X: 5.40 | MS2: 7.50"
+      "odds": "MS1: 1.16 | X: 6.40 | MS2: 9.50"
     }
   ]
 }
