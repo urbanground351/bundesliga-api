@@ -1,22 +1,14 @@
 {
-  "last_updated": "2026-12-19T08:23:40.499557",
+  "last_updated": "2026-12-19T14:26:26.827778",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
     {
       "league": "Almanya Bundesliga",
-      "home": "1. FC Köln (W)",
-      "away": "VfB Stuttgart (W)",
-      "time": "14:00",
-      "date": "19.12.2026",
-      "odds": "MS1: 1.54 | X: 3.90 | MS2: 4.60"
-    },
-    {
-      "league": "Almanya Bundesliga",
       "home": "1. FC Nürnberg (W)",
       "away": "Werder Bremen (W)",
-      "time": "16:00",
+      "time": "16:02",
       "date": "19.12.2026",
-      "odds": "MS1: 3.75 | X: 3.65 | MS2: 1.72"
+      "odds": "MS1: 1.46 | X: 3.20 | MS2: 8.50"
     },
     {
       "league": "Almanya Bundesliga",
@@ -24,7 +16,7 @@
       "away": "SC Paderborn 07",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.57 | X: 4.50 | MS2: 4.75"
+      "odds": "MS1: 1.52 | X: 4.60 | MS2: 5.10"
     },
     {
       "league": "Almanya Bundesliga",
@@ -32,7 +24,7 @@
       "away": "1. FC Köln",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.96 | X: 3.65 | MS2: 3.45"
+      "odds": "MS1: 2.05 | X: 3.70 | MS2: 3.20"
     },
     {
       "league": "Almanya Bundesliga",
@@ -40,7 +32,7 @@
       "away": "Hamburger SV",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.73 | X: 4.00 | MS2: 4.10"
+      "odds": "MS1: 1.67 | X: 4.20 | MS2: 4.20"
     },
     {
       "league": "Almanya Bundesliga",
@@ -48,7 +40,7 @@
       "away": "Eintracht Frankfurt",
       "time": "17:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.44 | X: 5.20 | MS2: 5.40"
+      "odds": "MS1: 1.38 | X: 5.40 | MS2: 6.25"
     },
     {
       "league": "Almanya Bundesliga",
@@ -56,7 +48,7 @@
       "away": "Borussia Dortmund",
       "time": "20:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.77 | X: 4.50 | MS2: 3.50"
+      "odds": "MS1: 1.80 | X: 4.50 | MS2: 3.40"
     },
     {
       "league": "Almanya Bundesliga",
@@ -72,7 +64,7 @@
       "away": "VfB Stuttgart",
       "time": "17:30",
       "date": "20.12.2026",
-      "odds": "MS1: 1.87 | X: 3.90 | MS2: 3.55"
+      "odds": "MS1: 1.91 | X: 3.80 | MS2: 3.50"
     },
     {
       "league": "Almanya Bundesliga",
@@ -88,7 +80,7 @@
       "away": "TSG Hoffenheim",
       "time": "19:30",
       "date": "20.12.2026",
-      "odds": "MS1: 3.90 | X: 4.00 | MS2: 1.77"
+      "odds": "MS1: 3.95 | X: 4.00 | MS2: 1.76"
     },
     {
       "league": "Almanya Bundesliga",
