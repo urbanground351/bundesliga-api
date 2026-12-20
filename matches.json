@@ -1,46 +1,14 @@
 {
-  "last_updated": "2026-12-20T15:46:51.879636",
+  "last_updated": "2026-12-20T19:38:17.058558",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
-    {
-      "league": "Almanya Bundesliga",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "time": "17:30",
-      "date": "20.12.2026",
-      "odds": "MS1: 2.70 | X: 2.48 | MS2: 3.25"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "Hamburger SV (W)",
-      "away": "Bayern Munich (W)",
-      "time": "18:00",
-      "date": "20.12.2026",
-      "odds": "MS1: 0.00 | X: 46.00 | MS2: 0.00"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "TSG Hoffenheim",
-      "time": "19:30",
-      "date": "20.12.2026",
-      "odds": "MS1: 3.90 | X: 4.10 | MS2: 1.75"
-    },
-    {
-      "league": "Almanya Bundesliga",
-      "home": "1. FSV Mainz 05 (W)",
-      "away": "Bayer Leverkusen (W)",
-      "time": "20:30",
-      "date": "20.12.2026",
-      "odds": "MS1: 10.00 | X: 5.80 | MS2: 1.18"
-    },
     {
       "league": "Almanya Bundesliga",
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
       "time": "21:30",
       "date": "20.12.2026",
-      "odds": "MS1: 2.23 | X: 3.60 | MS2: 2.88"
+      "odds": "MS1: 0.00 | X: 0.00 | MS2: 0.00"
     },
     {
       "league": "Almanya Bundesliga",
