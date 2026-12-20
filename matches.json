@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T04:47:47.132322",
+  "last_updated": "2026-12-20T10:27:57.731067",
   "source": "Kambi CDN (Bundesliga)",
   "matches": [
     {
@@ -48,7 +48,7 @@
       "away": "Borussia Mönchengladbach",
       "time": "21:30",
       "date": "20.12.2026",
-      "odds": "MS1: 2.10 | X: 3.60 | MS2: 3.10"
+      "odds": "MS1: 2.17 | X: 3.60 | MS2: 3.00"
     },
     {
       "league": "Almanya Bundesliga",
@@ -56,7 +56,7 @@
       "away": "1. FC Union Berlin (W)",
       "time": "20:00",
       "date": "21.12.2026",
-      "odds": "MS1: 1.16 | X: 6.40 | MS2: 9.50"
+      "odds": "MS1: 1.09 | X: 8.00 | MS2: 13.00"
     }
   ]
 }
